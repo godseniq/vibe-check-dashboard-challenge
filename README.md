@@ -1,36 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vibe-Check Incident Dashboard
 
-## Getting Started
+An AI-accelerated 60-Minute MVP for the Vibe-Check challenge. 
+Provides a real-time system monitoring dashboard that classifies incident text using simulated AI heuristics.
 
-First, run the development server:
+## How to Run
+1. `npm install`
+2. `npm run dev`
+3. Access `http://localhost:3000`
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## AI Scaffold & Debug Journey
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The entire repository was structured and generated rapidly using an Agentic AI (Google Gemini 3.1 Pro via Antigravity).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Planning phase:** AI was prompted to evaluate the Next.js tech stack due to time constraints, quickly recognizing that Next.js App Router eliminates the need for separate frontend/backend deployments and complex cross-origin requests. CSS modules were chosen to guarantee aesthetic delivery in pure CSS.
+- **Mock AI Layer:** Built heuristics based inference function instead of real Anthropic hookup to avoid key management overhead, demonstrating the service layer contract clearly while fulfilling the requirement.
+- **Testing:** The Agent wrote setup logic for Vitest + jsdom + testing-library simultaneously and linked it appropriately without having to break flow.
+- **Workflow:** The AI directly generated and placed the CSS, TypeScript logic, and REST routes while monitoring background installation loops to maximize the 60 minutes limit effectively.
